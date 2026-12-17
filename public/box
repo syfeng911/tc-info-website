@@ -128,6 +128,7 @@ $softwareMap = [ordered]@{
     "Google Chrome"    = "Google.Chrome"
     "LINE"     = "XPFCC4CD725961"
     "OpenShell" = "Open-Shell.Open-Shell-Menu"
+    "PdfCraft" = "ArtCraft.PdfCraft"
     "PotPlayer" = "Daum.PotPlayer"
     "RoboMouse" = "GITHUB:RoboMouse"
     "Rustdesk" = "RustDesk.RustDesk"
